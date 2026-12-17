@@ -1,4 +1,4 @@
-# ML Laboratory Examination 2026
+# Machine Learning Laboratory Examination 2026
 
 ## Repository contents
 - `easy.ipynb` — Q1 DS04 Housing Prices: OLS using area and furnishing status.
